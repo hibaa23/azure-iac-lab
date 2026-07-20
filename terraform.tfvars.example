@@ -1,0 +1,14 @@
+project_name       = "azurelab"
+location           = "Sweden Central"
+vm_size            = "Standard_B2ats_v2"
+admin_username     = "azureuser"
+
+# IMPORTANT : remplace par ton IP publique réelle (ex: "41.250.xx.xx/32")
+# Ne laisse jamais "*" en dehors d'un lab de test.
+allowed_ssh_source = "*"
+
+tags = {
+  project     = "azure-iac-lab"
+  environment = "lab"
+  managed_by  = "terraform"
+}
